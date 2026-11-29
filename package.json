@@ -27,7 +27,7 @@
 		"@astrojs/rss": "4.0.19",
 		"@astrojs/sitemap": "3.7.6",
 		"@astrojs/solid-js": "7.1.6",
-		"@iconify-json/lucide": "1.2.159",
+		"@iconify-json/lucide": "1.2.160",
 		"@iconify-json/simple-icons": "1.2.104",
 		"@resvg/resvg-wasm": "2.6.2",
 		"astro": "7.4.13",
