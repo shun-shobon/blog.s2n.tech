@@ -53,7 +53,7 @@
 		"@tailwindcss/vite": "4.3.5",
 		"@types/node": "26.6.11",
 		"@types/react": "19.3.3",
-		"eslint": "10.15.0",
+		"eslint": "10.16.0",
 		"html-rewriter-wasm": "0.4.1",
 		"prettier": "3.10.1",
 		"rollup-plugin-visualizer": "7.3.0",
