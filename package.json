@@ -26,7 +26,7 @@
 		"@astrojs/react": "7.1.9",
 		"@astrojs/rss": "4.0.20",
 		"@astrojs/sitemap": "3.7.7",
-		"@astrojs/solid-js": "7.1.6",
+		"@astrojs/solid-js": "8.0.0",
 		"@iconify-json/lucide": "1.2.164",
 		"@iconify-json/simple-icons": "1.2.105",
 		"@resvg/resvg-wasm": "2.6.2",
