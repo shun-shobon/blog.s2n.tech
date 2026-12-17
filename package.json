@@ -19,14 +19,14 @@
 		"typecheck": "astro check"
 	},
 	"dependencies": {
-		"@astrojs/cloudflare": "14.4.10",
+		"@astrojs/cloudflare": "15.0.0",
 		"@astrojs/markdown-remark": "7.3.10",
 		"@astrojs/mdx": "8.1.6",
 		"@astrojs/partytown": "2.1.9",
 		"@astrojs/react": "7.1.9",
 		"@astrojs/rss": "4.0.20",
 		"@astrojs/sitemap": "3.7.7",
-		"@astrojs/solid-js": "7.1.6",
+		"@astrojs/solid-js": "8.0.1",
 		"@iconify-json/lucide": "1.2.166",
 		"@iconify-json/simple-icons": "1.2.107",
 		"@resvg/resvg-wasm": "2.6.2",
