@@ -255,8 +255,8 @@ importers:
         specifier: 6.0.0
         version: 6.0.0(supports-color@10.2.2)
       satori:
-        specifier: 0.67.0
-        version: 0.67.0
+        specifier: 0.67.1
+        version: 0.67.1
       solid-js:
         specifier: 1.9.21
         version: 1.9.21
@@ -4665,8 +4665,8 @@ packages:
   sass-formatter@0.7.9:
     resolution: {integrity: sha512-CWZ8XiSim+fJVG0cFLStwDvft1VI7uvXdCNJYXhDvowiv+DsbD1nXLiQ4zrE5UBvj5DWZJ93cwN0NX5PMsr1Pw==}
 
-  satori@0.67.0:
-    resolution: {integrity: sha512-Yf+HnHgxbBdqpGPYoNNTfMGRX+ql4yGWHH04JB+aRZXRLdIq1pAzp08RrTiR0jthAvBjWSt+e2S8xfeXo05HAw==}
+  satori@0.67.1:
+    resolution: {integrity: sha512-i3DW4mMm7dBmHpMQHVztnhrrXZ5uBJVYToOJitUHHgCM1G3MMRVCb9FMvlX2H66TrhuBTOa7ETk7aHmpCokMLQ==}
     engines: {node: '>=16'}
 
   satteri@0.11.7:
@@ -10431,7 +10431,7 @@ snapshots:
     dependencies:
       suf-log: 2.5.3
 
-  satori@0.67.0:
+  satori@0.67.1:
     dependencies:
       '@shuding/opentype.js': 1.4.0-beta.0
       css-background-parser: 0.1.0
